@@ -1,8 +1,7 @@
-// Task 1
-
-let age = 25;
-let hasID = true;
-let attendancePercentage = 80;
+// Task 1 - Employee Login Eligibility
+let age = Number(prompt("Please enter your age:"));
+let hasID = confirm("Do you have your Employee ID with you? (Click OK for Yes, Cancel for No)");
+let attendancePercentage = Number(prompt("Please enter your attendance percentage (0-100):"));
 
 if (age >= 18 && hasID && attendancePercentage >= 75) {
     console.log("Access Granted");
@@ -10,9 +9,8 @@ if (age >= 18 && hasID && attendancePercentage >= 75) {
     console.log("Access Denied");
 }
 
-// Task 2
-
-let marks = 87;
+// Task 2 - Student Grade System
+let marks = Number(prompt("Please enter student marks (0-100):"));
 
 if (marks >= 90 && marks <= 100) {
     console.log("Grade A+");
@@ -26,10 +24,9 @@ if (marks >= 90 && marks <= 100) {
     console.log("Fail");
 }
 
-// Task 3
-
+// Task 3 - ATM Withdrawal
 let balance = 5000;
-let withdraw = 3000;
+let withdraw = Number(prompt(`Please enter the amount you want to withdraw (in multiples of 100):`));
 
 if (withdraw <= balance && withdraw % 100 === 0) {
     balance -= withdraw; // balance = balance - withdraw
@@ -39,9 +36,8 @@ if (withdraw <= balance && withdraw % 100 === 0) {
     console.log("Transaction Failed: Invalid amount or insufficient balance.");
 }
 
-// Task 4
-
-let choice = 4;
+// Task 4 - Food Ordering App
+let choice = Number(prompt("Please enter your choice number (1-5):"));
 
 switch (choice) {
     case 1:
@@ -63,10 +59,9 @@ switch (choice) {
         console.log("Invalid Choice");
 }
 
-// Task 5
-
-let purchaseAmount = 6000;
-let isPremium = true;
+// Task 5 - E-Commerce Discount
+let purchaseAmount = Number(prompt("Please enter total purchase amount:"));
+let isPremium = confirm("Are you a Premium User? (Click OK for Yes, Cancel for No)");
 let discountPercentage = 0;
 
 if (purchaseAmount > 5000 && isPremium) {
@@ -82,23 +77,20 @@ console.log(`Original Price: ${purchaseAmount}`);
 console.log(`Discount: ${discountAmount} (${discountPercentage}%)`);
 console.log(`Final Price: ${finalPrice}`);
 
-// Task 6
-
+// Task 6 - Attendance Report
 for (let day = 1; day <= 30; day++) {
     console.log(`Day ${day} Present`);
 }
 
-// Task 7
-
+// Task 7 - Even Number Generator
 for (let i = 1; i <= 100; i++) {
     if (i % 2 === 0) {
         console.log(i);
     }
 }
 
-// Task 8
-
-let mobileNumber = "9876543210"; 
+// Task 8 - Mobile Number Validation
+let mobileNumber = prompt("Please enter your 10-digit mobile number:"); 
 let firstChar = mobileNumber.charAt(0);
 
 if (mobileNumber.length === 10 && (firstChar === '6' || firstChar === '7' || firstChar === '8' || firstChar === '9')) {
@@ -107,16 +99,14 @@ if (mobileNumber.length === 10 && (firstChar === '6' || firstChar === '7' || fir
     console.log("Invalid Mobile Number");
 }
 
-// Task 9
-
+// Task 9 - Shopping Cart
 const cart = ["Milk", "Bread", "Egg", "Rice", "Oil"];
 
 console.log(`First Item: ${cart[0]}`);
 console.log(`Last Item: ${cart[cart.length - 1]}`);
 console.log(`Total Items: ${cart.length}`);
 
-// Task 10
-
+// Task 10 - Employee Database
 const employee = {
     name: "John Doe",
     salary: 50000,
@@ -128,21 +118,19 @@ console.log(`Employee Name: ${employee.name}`);
 console.log(`Department: ${employee.department}`);
 console.log(`Experience: ${employee.experience} years`);
 
-// Task 11
-
-let name = "Naveen";
-let id = 1045;
-let department = "Development";
+// Task 11 - Company ID Generator
+let name = prompt("Please enter employee name:");
+let id = prompt("Please enter numerical employee ID:");
+let department = prompt("Please enter department branch:");
 
 console.log(`Welcome ${name}`);
 console.log(`Your Employee ID is EMP${id}`);
 console.log(`Department : ${department}`);
 
-// Task 12
-
-let username = prompt("Enter Name:");
-let userAge = prompt("Enter Age:");
-let acceptTerms = confirm("Do you accept Terms?");
+// Task 12 - User Registration
+let username = prompt("Please enter your full name for registration:");
+let userAge = prompt("Please enter your current age:");
+let acceptTerms = confirm("Do you accept the Terms and Conditions of our service?");
 
 if (acceptTerms) {
     alert("Registered Successfully");
@@ -150,10 +138,9 @@ if (acceptTerms) {
     alert("Registration Failed: You must accept the terms.");
 }
 
-// Task 13
-
-let salary = 35000;
-let incrementPercentage = 15;
+// Task 13 - Salary Increment Calculator
+let salary = Number(prompt("Please enter base salary amount:"));
+let incrementPercentage = Number(prompt("Please enter increment percentage rate (e.g., 15):"));
 
 let incrementAmount = (salary * incrementPercentage) / 100;
 let newSalary = salary + incrementAmount;
@@ -162,11 +149,10 @@ console.log(`Old Salary: ${salary}`);
 console.log(`Increment Amount: ${incrementAmount}`);
 console.log(`New Salary: ${newSalary}`);
 
-// Task 14
-
-let burgerPrice = 150;
-let pizzaPrice = 300;
-let juicePrice = 80;
+// Task 14 - Restaurant Bill Generator
+let burgerPrice = Number(prompt("Please enter total price for Burgers ordered:"));
+let pizzaPrice = Number(prompt("Please enter total price for Pizzas ordered:"));
+let juicePrice = Number(prompt("Please enter total price for Juices ordered:"));
 
 let subtotal = burgerPrice + pizzaPrice + juicePrice;
 let gst = (subtotal * 18) / 100;
@@ -176,8 +162,7 @@ console.log(`Subtotal: ${subtotal}`);
 console.log(`GST 18%: ${gst}`);
 console.log(`Grand Total: ${grandTotal}`);
 
-// Task 15
-
+// Task 15 - Company Attendance Dashboard
 const employeeAttendance = [
     { name: "Rahul", status: "Present" },
     { name: "Arun", status: "Absent" },
